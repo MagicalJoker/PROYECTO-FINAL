@@ -33,6 +33,7 @@ Las siguientes tecnologías están previstas para el desarrollo del proyecto:
 ### Backend
 - Java
 - Spring Boot
+  
 
 ### Base de datos
 - MySQL
