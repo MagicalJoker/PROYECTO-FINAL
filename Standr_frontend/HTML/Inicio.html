@@ -1,0 +1,209 @@
+<!-- Cabecera de la página de inicio, que compartirá con el resto de páginas del sitio web. -->
+<!-- Contiene el logo, el menú de navegación y los botones de inicio de sesión y registro. -->
+<header class="site-header">
+    <div class="container header-content">
+
+        <a class="logo" href="/">
+            <img src="logo.svg" alt="Standr">
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="/">Inicio</a></li>
+                <li><a href="/mercados">Explorar mercados</a></li>
+                <li><a href="/como-funciona">Cómo funciona</a></li>
+                <li><a href="/paneles">Paneles</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions"> 
+            <a href="/InicioSesion">Iniciar sesión</a>
+            <a href="/Registro" class="btn-primary">
+                Registrarse
+            </a>
+        </div>
+
+    </div>
+</header>
+
+<!-- Sección principal de la página de inicio, que contiene un título, una descripción y un formulario de búsqueda de eventos. -->
+<section class="hero">
+    <div class="container hero-content">
+
+        <h1>Encuentra eventos cerca de ti</h1>
+
+        <p>
+            Descubre eventos, conecta con comerciantes...
+        </p>
+
+        <form class="search-form">
+
+            <div class="form-group">
+                <label for="location">Ubicación</label>
+                <input type="text" id="location">
+            </div>
+
+            <div class="form-group">
+                <label for="date">Fecha</label>
+                <input type="date" id="date">
+            </div>
+
+            <div class="form-group">
+                <label for="category">Categoría</label>
+                <select id="category">
+                    <option>Todas las categorías</option>
+                </select>
+            </div>
+
+            <button type="submit">
+                Buscar evento
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<!-- Sección de eventos destacados, que muestra una lista de eventos destacados con un enlace para ver todos los eventos. -->
+<section class="featured-events">
+
+    <div class="container">
+
+        <!-- Encabezado -->
+        <div class="featured-header">
+
+            <div>
+                <h2>Eventos destacados</h2>
+                <p>
+                    Descubre los mercados más interesantes
+                    cerca de ti.
+                </p>
+            </div>
+
+            <a href="/eventos" class="btn-secondary">
+                Ver todos los eventos →
+            </a>
+
+        </div>
+
+        <!-- Lista de eventos destacados -->
+        <!-- Cada evento se representa como un artículo con una imagen, categoría, título, ubicación, fechas y un enlace para ver detalles. -->
+
+        <!-- Evento 1 -->
+       <article class="event-card">
+
+    <img src="/img/evento1.jpg" alt="Mercado artesanal">
+
+    <div class="event-info">
+
+        <span class="event-category">ARTESANÍA</span>
+
+        <h3>Mercado medieval Villanueva del Rio</h3>
+
+        <p class="event-location">
+            Plaza iglesia, Villanueva
+        </p>
+
+        <div class="event-dates">
+
+            <div class="date-item">
+                <span>Fecha de inicio</span>
+                <time datetime="2026-12-15">
+                    13/10/26
+                </time>
+            </div>
+
+            <div class="date-item">
+                <span>Fecha de fin</span>
+                <time datetime="2026-12-18">
+                    16/10/26
+                </time>
+            </div>
+
+        </div>
+
+        <a href="/eventos/1">Ver detalles →</a>
+
+    </div>
+
+</article>
+
+<!-- Evento 2 -->
+       <article class="event-card">
+
+    <img src="/img/evento2.jpg" alt="Mercado Vintage">
+
+    <div class="event-info">
+
+        <span class="event-category">VINTAGE</span>
+
+        <h3>Mercado Vintage de Madrid </h3>
+
+        <p class="event-location">
+           Plaza Nueva, Madrid
+        </p>
+
+        <div class="event-dates">
+
+            <div class="date-item">
+                <span>Fecha de inicio</span>
+                <time datetime="2026-12-15">
+                    04/12/26
+                </time>
+            </div>
+
+            <div class="date-item">
+                <span>Fecha de fin</span>
+                <time datetime="2026-12-18">
+                    06/12/26
+                </time>
+            </div>
+
+        </div>
+
+        <a href="/eventos/2">Ver detalles →</a>
+
+    </div>
+
+</article>
+
+<!-- Evento 3 -->
+       <article class="event-card">
+
+    <img src="/img/evento3.jpg" alt="Mercado Cerámica">
+
+    <div class="event-info">
+
+        <span class="event-category">CERÁMICA</span>
+
+        <h3>Mercado Cerámica de Valencia</h3>
+
+        <p class="event-location">
+           Jardines del Vivero, Valencia
+        </p>
+
+        <div class="event-dates">
+
+            <div class="date-item">
+                <span>Fecha de inicio</span>
+                <time datetime="2026-12-15">
+                    30/11/26
+                </time>
+            </div>
+
+            <div class="date-item">
+                <span>Fecha de fin</span>
+                <time datetime="2026-12-18">
+                    30/11/26
+                </time>
+            </div>
+
+        </div>
+
+        <a href="/eventos/3">Ver detalles →</a>
+
+    </div>
+
+</article>
+
+<!-- Resto de eventos destacados se puede agregar aquí siguiendo la misma estructura. -->
