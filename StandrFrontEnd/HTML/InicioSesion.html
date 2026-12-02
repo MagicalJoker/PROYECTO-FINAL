@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!-- CAMBIO respecto al original: estructura estándar HTML5 y viewport de UT3 -->
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión – Standr</title>
+    <!-- CAMBIO respecto al original: hoja de estilo externa vinculada con <link> -->
+    <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+
+            <!-- CAMBIO respecto al original: rutas ajustadas a archivos locales y ../img/ -->
+            <a class="logo" href="Inicio.html">
+                <img src="../img/logo.svg" alt="Standr">
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="Inicio.html">Inicio</a></li>
+                    <li><a href="Inicio.html#eventos-destacados">Explorar mercados</a></li>
+                    <li><a href="Inicio.html#eventos-destacados">Cómo funciona</a></li>
+                    <li><a href="InicioSesion.html">Paneles</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="InicioSesion.html">Iniciar sesión</a>
+                <a href="Registro.html" class="btn-primary">
+                    Registrarse
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="login-page">
+
+        <section class="login-intro">
+
+            <span class="intro-label">
+                Iniciar sesión en tu cuenta de Standr
+            </span>
+
+            <h1>
+                Un solo acceso para organizar,
+                vender o visitar.
+            </h1>
+
+            <p>
+                Los perfiles que elegiste al registrarte
+                quedan guardados y solo se abren los
+                paneles que te corresponden.
+            </p>
+
+            <p>
+                Si solo eres visitante no hace falta
+                iniciar sesión.
+            </p>
+
+        </section>
+
+        <!-- CAMBIO respecto al original: eliminada la <section class="login-container"> vacía del final -->
+        <form class="login-form">
+
+            <div class="form-heading">
+
+                <h2>Inicia sesión</h2>
+
+                <p>
+                    Entra con el email y la contraseña
+                    de tu cuenta.
+                </p>
+
+            </div>
+
+            <!-- Campo email (mantiene id y type del original) -->
+            <div class="form-group">
+
+                <label for="email">EMAIL</label>
+
+                <input
+                    type="email"
+                    id="email"
+                >
+
+            </div>
+
+            <!-- Campo contraseña (mantiene id y type del original) -->
+            <div class="form-group">
+
+                <label for="password">CONTRASEÑA</label>
+
+                <input
+                    type="password"
+                    id="password"
+                >
+
+            </div>
+
+            <button type="submit" class="btn-login">
+                Entrar
+            </button>
+
+            <div class="login-links">
+
+                <!-- CAMBIO respecto al original: enlaces ajustados a InicioSesion.html y Registro.html -->
+                <a href="InicioSesion.html">
+                    ¿Has olvidado tu contraseña?
+                </a>
+
+                <a href="Registro.html">
+                    Crear una cuenta
+                </a>
+
+            </div>
+
+            <small class="login-legal">
+                Al crear tu cuenta aceptas recibir
+                comunicaciones sobre mercadillos y
+                ferias de Standr. Puedes darte de baja
+                cuando quieras.
+            </small>
+
+        </form>
+
+    </main>
+</body>
+</html>
