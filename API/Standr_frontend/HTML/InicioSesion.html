@@ -1,133 +1,131 @@
-<header class="site-header">
-    <div class="container header-content">
+<!DOCTYPE html>
+<!-- CAMBIO respecto al original: estructura estándar HTML5 y viewport de UT3 -->
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión – Standr</title>
+    <!-- CAMBIO respecto al original: hoja de estilo externa vinculada con <link> -->
+    <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
 
-        <a class="logo" href="/">
-            <img src="logo.svg" alt="Standr">
-        </a>
-
-        <nav>
-            <ul>
-                <li><a href="/">Inicio</a></li>
-                <li><a href="/mercados">Explorar mercados</a></li>
-                <li><a href="/como-funciona">Cómo funciona</a></li>
-                <li><a href="/paneles">Paneles</a></li>
-            </ul>
-        </nav>
-
-        <div class="header-actions">
-            <a href="/InicioSesion.html">Iniciar sesión</a>
-            <a href="/Registro" class="btn-primary">
-                Registrarse
+            <!-- CAMBIO respecto al original: rutas ajustadas a archivos locales y ../img/ -->
+            <a class="logo" href="Inicio.html">
+                <img src="../img/logo.svg" alt="Standr">
             </a>
+
+            <nav>
+                <ul>
+                    <li><a href="Inicio.html">Inicio</a></li>
+                    <li><a href="Inicio.html#eventos-destacados">Explorar mercados</a></li>
+                    <li><a href="Inicio.html#eventos-destacados">Cómo funciona</a></li>
+                    <li><a href="InicioSesion.html">Paneles</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="InicioSesion.html">Iniciar sesión</a>
+                <a href="Registro.html" class="btn-primary">
+                    Registrarse
+                </a>
+            </div>
+
         </div>
+    </header>
 
-    </div>
-</header>
+    <main class="login-page">
 
-<!-- Inicio de sesión, que contiene un título, una descripción y un formulario de inicio de sesión. -->
-<main class="login-page">
+        <section class="login-intro">
 
-    <!-- Presentación izquierda -->
-    <section class="login-intro">
+            <span class="intro-label">
+                Iniciar sesión en tu cuenta de Standr
+            </span>
 
-        <span class="intro-label">
-            Iniciar sesión en tu cuenta de Standr
-        </span>
+            <h1>
+                Un solo acceso para organizar,
+                vender o visitar.
+            </h1>
 
-        <h1>
-            Un solo acceso para organizar
-            vender o visitar.
-        </h1>
+            <p>
+                Los perfiles que elegiste al registrarte
+                quedan guardados y solo se abren los
+                paneles que te corresponden.
+            </p>
 
-        <p>
-            Los perfiles que elegiste al registrarte
-            quedan guardados y solo se abren los
-            paneles que te corresponden.
-        </p>
+            <p>
+                Si solo eres visitante no hace falta
+                iniciar sesión.
+            </p>
 
-        <p>
-            Si solo eres visitante no hace falta
-            iniciar sesión.
-        </p>
+        </section>
 
-    </section>
+        <!-- CAMBIO respecto al original: eliminada la <section class="login-container"> vacía del final -->
+        <form class="login-form">
 
-    <!-- Formulario de inicio de sesión, que contiene campos para el correo electrónico y la contraseña. -->
-    <form class="login-form">
+            <div class="form-heading">
 
-    <div class="form-heading">
+                <h2>Inicia sesión</h2>
 
-        <h2>Inicia sesión</h2>
+                <p>
+                    Entra con el email y la contraseña
+                    de tu cuenta.
+                </p>
 
-        <p>
-            Entra con el email y la contraseña
-            de tu cuenta.
-        </p>
+            </div>
 
-    </div>
+            <!-- Campo email (mantiene id y type del original) -->
+            <div class="form-group">
 
-    <!-- Email -->
-    <div class="form-group">
+                <label for="email">EMAIL</label>
 
-        <label for="email">EMAIL</label>
+                <input
+                    type="email"
+                    id="email"
+                >
 
-        <input
-            type="email"
-            id="email"
-            name="email"
-            placeholder="tu@email.com"
-            autocomplete="email"
-            required
-        >
+            </div>
 
-    </div>
+            <!-- Campo contraseña (mantiene id y type del original) -->
+            <div class="form-group">
 
-    <!-- Contraseña -->
-    <div class="form-group">
+                <label for="password">CONTRASEÑA</label>
 
-        <label for="password">CONTRASEÑA</label>
+                <input
+                    type="password"
+                    id="password"
+                >
 
-        <input
-            type="password"
-            id="password"
-            name="password"
-            placeholder="Mínimo 8 caracteres"
-            autocomplete="current-password"
-            required
-        >
+            </div>
 
-    </div>
+            <button type="submit" class="btn-login">
+                Entrar
+            </button>
 
-    <!-- Botón entrar -->
-    <button type="submit" class="btn-login">
-        Entrar
-    </button>
+            <div class="login-links">
 
-    <!-- Enlaces secundarios -->
-    <div class="login-links">
+                <!-- CAMBIO respecto al original: enlaces ajustados a InicioSesion.html y Registro.html -->
+                <a href="InicioSesion.html">
+                    ¿Has olvidado tu contraseña?
+                </a>
 
-        <a href="/recuperar-password">
-            ¿Has olvidado tu contraseña?
-        </a>
+                <a href="Registro.html">
+                    Crear una cuenta
+                </a>
 
-        <a href="/registro">
-            Crear una cuenta
-        </a>
+            </div>
 
-    </div>
+            <small class="login-legal">
+                Al crear tu cuenta aceptas recibir
+                comunicaciones sobre mercadillos y
+                ferias de Standr. Puedes darte de baja
+                cuando quieras.
+            </small>
 
-    <!-- Información adicional -->
-    <small class="login-legal">
-        Al crear tu cuenta aceptas recibir
-        comunicaciones sobre mercadillos y
-        ferias de Standr. Puedes darte de baja
-        cuando quieras.
-    </small>
+        </form>
 
-</form>
-    <section class="login-container">
-
-
-    </section>
-
-</main>
+    </main>
+</body>
+</html>
