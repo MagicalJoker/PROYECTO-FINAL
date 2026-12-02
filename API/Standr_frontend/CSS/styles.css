@@ -1,0 +1,144 @@
+/* Colores básicos del proyecto */
+:root {
+    --verde: #1B3B31;
+    --mostaza: #C88A3B;
+    --fondo: #FAF8F5;
+    --blanco: #FFFFFF;
+    --borde: #E5E0D8;
+    --texto: #1E2824;
+}
+
+/* Hace que padding y borde entren dentro del ancho */
+* {
+    box-sizing: border-box;
+}
+
+/* Estilo general de la página */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+}
+
+/* Enlaces sin subrayado */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Marca el elemento al moverse con el teclado */
+:focus-visible {
+    outline: 2px solid var(--mostaza);
+}
+
+/* Cabecera */
+.site-header {
+    background-color: var(--verde);
+    color: var(--blanco);
+    padding: 15px 20px;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Menú en horizontal */
+.site-header nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-header nav li {
+    margin-right: 15px;
+}
+
+.header-actions a {
+    margin-left: 10px;
+}
+
+/* Botones principales */
+.btn-primary {
+    background-color: var(--mostaza);
+    color: var(--blanco);
+    padding: 8px 14px;
+    border-radius: 5px;
+}
+
+.btn-register {
+    background-color: var(--mostaza);
+    color: var(--blanco);
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn-login {
+    background-color: var(--verde);
+    color: var(--blanco);
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Portada y buscador */
+.hero {
+    background-color: var(--verde);
+    color: var(--blanco);
+    padding: 40px 20px;
+}
+
+.search-form {
+    background-color: var(--blanco);
+    color: var(--texto);
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.search-form button {
+    background-color: var(--verde);
+    color: var(--blanco);
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Cajas de login y registro */
+.login-form,
+.register-form {
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    padding: 20px;
+    margin: 25px auto;
+    max-width: 500px;
+    border-radius: 8px;
+}
+
+/* Tarjetas de eventos */
+.featured-events .container {
+    display: flex;
+    padding: 20px;
+}
+
+.event-card {
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    padding: 15px;
+    margin-right: 15px;
+    width: 280px;
+    border-radius: 8px;
+}
+
+.event-category {
+    display: inline-block;
+    background-color: #E7EFEA;
+    color: var(--verde);
+    padding: 3px 8px;
+    font-size: 12px;
+    border-radius: 5px;
+}
